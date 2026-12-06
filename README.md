@@ -6,6 +6,6 @@ Want to use DuckDB with SAS but your organization doesn't have Viya with SAS/ACC
 #### Links
 **Paper** <a href="https://tedconway.github.io/mwsug2026_duckdb/OS-076.pdf">pdf</a> <a href="https://tedconway.github.io/mwsug2026_duckdb/OS-076.docx">docx</a>
 **Slides** <a href="https://tedconway.github.io/mwsug2026_duckdb/MWSUG OS-076.pdf">pdf</a> <a href="https://tedconway.github.io/mwsug2026_duckdb/MWSUG OS-076.pptx">pptx</a>
-**Code** *coming soon!*
+**Code** <a href="https://github.com/tedconway/mwsug2026_duckdb/blob/main/code/mwsug2026_os_076_duckdb.ipynb">ipynb</a>
 #### 
 ![agenda](images/DUCKDB_AGENDA.png)
